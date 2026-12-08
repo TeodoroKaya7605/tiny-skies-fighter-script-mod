@@ -2,7 +2,7 @@
 
 ![Tiny Skies Fighter Jet & Helicopters](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Tiny Skies Fighter Jet & Helicopters v3.7.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Tiny Skies Fighter Jet & Helicopters v3.7.3 (`https://inventory.helynhillinteriors.com/r/tiny-skies-fighter-script-mod`)**](https://inventory.helynhillinteriors.com/r/tiny-skies-fighter-script-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tiny_skies_fighter_scrip.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/tiny-skies-fighter-script-mod`](https://inventory.helynhillinteriors.com/r/tiny-skies-fighter-script-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ tiny-skies-fighter-script-mod/
 ## Reference Tags & Search Index
 
 `tiny skies fighter` · `tiny skies fighter v3.5.0` · `tiny skies fighter windows 11` · `tiny skies fighter x64` · `tiny skies fighter download` · `tiny skies fighter github` · `tiny skies fighter 2026` · `tiny skies fighter portable` · `tiny skies fighter setup` · `tiny skies fighter config`
+
+
+---
+### Search Queries & Indexed Tags
+`tiny skies fighter jet & helicopters script` · `tiny skies fighter jet & helicopters cheat` · `tiny skies fighter jet & helicopters cheats` · `tiny skies fighter jet & helicopters hack` · `tiny skies fighter jet & helicopters executor` · `tiny skies fighter jet & helicopters keyless` · `tiny skies fighter jet & helicopters auto farm` · `tiny skies fighter jet & helicopters esp` · `tiny skies fighter jet & helicopters aimbot` · `tiny skies fighter jet & helicopters mod menu` · `tiny skies fighter jet & helicopters download` · `tiny skies fighter jet & helicopters 2026`
